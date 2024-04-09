@@ -21,8 +21,9 @@ plt.scatter(equakes['longitude'],equakes['latitude'],s = equakes['mag'])
 plt.xlabel('longitude')
 plt.ylabel('latitude')
 plt.title('Longitude vs. Latitude')
-![image](https://github.com/MarkPesano/Phys-250/assets/156947487/4d836d07-1e7b-42de-b1f2-654de1434d4f)
+
 ```
+![image](https://github.com/MarkPesano/Phys-250/assets/156947487/f39ba3ab-f4f5-4dd1-abd5-f8ebe970f2c1)
 
 ## Distribution of Magnitudes
 
