@@ -95,7 +95,7 @@ This is the graph that extends to the Dominant value.
 # Recommending Changes in Building Codes 
 As we look at Mexico City after the earthquakes, many buildings were damaged and that is due to the fact that high buildings are more affected by longer periods. In our lab the period was .3 seconds and the frequency was 3.3. When we follow the scaling relation between the frequency and the number of stories of the building, we can see which building would survive.
 ```
- f_0 = \frac{10}{N_{stories}} 
+$ f_0 = \frac{10}{N_{stories}} $ 
 ```
 As we ascend in number of stories, we quickly see the number getting close to our resonate value, once we get to 3 we are at the frequency of the earthquake. 
 If I were in charge of the building code violations I would limit the permit to three stories high because of the constant vulnerability to earthquakes. The graph of longitude Vs. Latitude shows that they are sandwiched near two different plate boundaries. I believe that keeping the city to a three story limit is the perfect plan to obtain safety. 
