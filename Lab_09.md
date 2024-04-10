@@ -34,7 +34,8 @@ plt.yscale('log')
 plt.xlabel('scale of earthquake')
 plt.ylabel('Number of earthquakes')
 ```
-![image](https://github.com/MarkPesano/Phys-250/assets/156947487/b0ae66d2-d6cc-4c37-aa8e-4f68841b79d1)
+![image](https://github.com/MarkPesano/Phys-250/assets/156947487/0c334529-fe15-45bc-8100-255c1c73e41a)
+
 From this histogram we can see that there are very few earthquakes that have a magnitude of 8 between 1984-86. We can infer from the histogram that these are not very common, which can be expressed as a percentage of earthquakes with a magnitude of 8. There were roughly 3 earthquakes in those 2 years that had an magnitude of 8, which when divided by the total number of earthquakes, the chance of the intensity to be 8 is a .01 %.
 # Mexico City Earthquakes of 1985
 In this section we used wget to bring the data from the .csv file. The .csv file provided contained the information taken from a seismograph in Mexico City at the time of the earthquake. The .csv file contains five columns of measurement number, time of measurement, acceleration, velocity, and displacement. 
@@ -94,7 +95,7 @@ This is the graph that extends to the Dominant value.
 # Recommending Changes in Building Codes 
 As we look at Mexico City after the earthquakes, many buildings were damaged and that is due to the fact that high buildings are more affected by longer periods. In our lab the period was .3 seconds and the frequency was 3.3. When we follow the scaling relation between the frequency and the number of stories of the building, we can see which building would survive.
 ```
-$$ f_0 = \frac{10}{N_{stories}} $$
+ f_0 = \frac{10}{N_{stories}} 
 ```
 As we ascend in number of stories, we quickly see the number getting close to our resonate value, once we get to 3 we are at the frequency of the earthquake. 
 If I were in charge of the building code violations I would limit the permit to three stories high because of the constant vulnerability to earthquakes. The graph of longitude Vs. Latitude shows that they are sandwiched near two different plate boundaries. I believe that keeping the city to a three story limit is the perfect plan to obtain safety. 
